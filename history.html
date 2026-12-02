@@ -415,6 +415,14 @@ h1.hero-title em { color: var(--yellow); font-style: normal; }
   transition: background 0.15s;
 }
 .back-link:hover { background: var(--yellow-dark); color: var(--off-white); }
+.future-link {
+  position: absolute; top: 1rem; left: 1rem; z-index: 5;
+  font-family: var(--font-display); font-size: 0.95rem; letter-spacing: 0.12em;
+  color: var(--black); background: var(--yellow); text-decoration: none;
+  padding: 0.45em 1.2em; transition: background 0.15s;
+}
+.future-link:hover { background: var(--yellow-dark); color: var(--off-white); }
+@media (max-width: 700px) { .hero { padding-top: 4.5rem; } }
 </style>
 </head>
 <body>
@@ -427,6 +435,7 @@ h1.hero-title em { color: var(--yellow); font-style: normal; }
 
 <!-- HERO -->
 <section class="hero">
+  <a class="future-link" href="https://ki-impact.org" title="Zur Startseite: die nächsten Events">← BACK TO THE FUTURE</a>
   <img class="hero-cat" src="1775660197126_KI-Impact_Katze_Logo.png" alt="KI-Impact Katze" onerror="this.style.display='none'">
   <div class="hero-badge">KI-Impact Group · Schramberg · seit 2024 &nbsp;·&nbsp; <a href="https://www.linkedin.com/groups/9804412/" target="_blank" rel="noopener" style="color:var(--yellow); text-decoration:underline; text-underline-offset:3px; font-weight:700;">Mach mit! →</a></div>
   <h1 class="hero-title">THE <em>FUTURE'S</em><br>PAST</h1>
@@ -435,7 +444,6 @@ h1.hero-title em { color: var(--yellow); font-style: normal; }
     Alle Events, Workshops und Meilensteine der KI-Impact Group.
   </p>
   <p class="hero-motto"><a href="https://www.linkedin.com/groups/9804412/" target="_blank" rel="noopener">NIT SCHWÄTZA – MACHA!</a></p>
-  <p style="margin:18px 0 0"><a class="back-link" href="https://ki-impact.org" title="Zur Startseite: die nächsten Events">BACK TO THE FUTURE →</a></p>
   <div class="hero-stripe"></div>
   <div class="scroll-hint">↓ Chronik</div>
 </section>
@@ -939,7 +947,7 @@ h1.hero-title em { color: var(--yellow); font-style: normal; }
 
 <div class="history-footer">
   <p>KI-Impact Group · Schramberg · „Silicon Valley meets Black Forest"</p>
-  <a class="back-link" href="https://ki-impact.org">BACK TO THE FUTURE → KI-IMPACT.ORG</a>
+  <a class="back-link" href="https://ki-impact.org">← BACK TO THE FUTURE · KI-IMPACT.ORG</a>
 </div>
 
 <script>
