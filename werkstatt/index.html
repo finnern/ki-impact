@@ -51,6 +51,11 @@
   .person strong{display:block;font-size:17px}
   .person span{color:var(--grey)}
   .note{font-size:15px;color:var(--grey)}
+  .gains{display:grid;gap:14px;margin:1.2em 0}
+  @media(min-width:640px){.gains{grid-template-columns:1fr 1fr}}
+  .gain{border:2px solid var(--ink);border-radius:6px;padding:16px 18px}
+  .gain strong{display:block;font-size:18px;margin-bottom:.3em}
+  .gain p{margin:0;font-size:16px}
   .bridge{border:2px solid var(--ink);border-radius:6px;padding:20px 22px;margin:3em 0 0;background:#fafafa}
   footer{border-top:1px solid var(--rule);padding:26px 20px;font-size:14px;color:var(--grey);text-align:center}
   footer a{color:var(--grey)}
@@ -91,6 +96,14 @@
   <h2>Warum nicht einfach selbst prompten?</h2>
   <p>Einen ersten Entwurf liefert heute jede KI in Minuten. Was kein Prompt liefert, sind die Sonderfälle: die Anfrage, die in keine Kategorie passt, das Dokument im ungewöhnlichen Format, die Ausnahme, die nur die Kollegin aus dem Vertrieb kennt. An diesen Stellen entscheidet sich, ob eine Lösung im Alltag trägt oder nach der Demo liegen bleibt.</p>
   <p>Genau darüber reden wir in der Werkstatt, mehrere Betriebe an einem Tisch: Welche Sonderfälle sind bei euch aufgetaucht? Wie habt ihr sie gelöst? Wo stößt die KI an Grenzen, und was hat bei den anderen funktioniert? <strong>Geteilt wird die Landkarte, nicht das Gelände:</strong> Muster, Sonderfälle und Erfahrungen gehen in die Runde, eure Daten und eure Lösung bleiben bei euch.</p>
+
+  <h2>Was jede Seite mitnimmt</h2>
+  <div class="gains">
+    <div class="gain"><strong>Betriebe</strong><p>Einen am echten Fall erprobten Lösungsansatz, mit euren eigenen (anonymisierten) Daten. Die Sonderfälle und Erfahrungen der anderen Betriebe am Tisch. Und ein klares Bild: was funktioniert, wo die Grenzen liegen und was ihr selbst weiterführen könnt.</p></div>
+    <div class="gain"><strong>Studierende</strong><p>Leistungspunkte für die Arbeit an echten Problemen statt an Übungsaufgaben. Die Erfahrung, wie eine KI-Lösung im Alltag eines Betriebs ankommt. Kontakte zu Unternehmen aus der Region, und wo ein Thema trägt, eine Abschlussarbeit.</p></div>
+    <div class="gain"><strong>Hochschule</strong><p>Praxisfragen aus der Region direkt in der Lehre. Transfer in beide Richtungen: Wissen geht in die Betriebe, echte Probleme kommen in die Hochschule. Dazu mögliche Themen für Abschlussarbeiten und Forschungsprojekte.</p></div>
+    <div class="gain"><strong>Region</strong><p>Talente, die hier lernen, KI im Betrieb zum Laufen zu bringen, und Betriebe, die sie dabei kennenlernen. So entwickeln sich Fachkräfte im Schwarzwald, statt abzuwandern.</p></div>
+  </div>
 
   <h2>Für wen</h2>
   <ul class="plain">
