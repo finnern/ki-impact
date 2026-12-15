@@ -490,7 +490,13 @@
             .tline-img-flex { grid-template-columns: 80px 1fr; }
             .tline-img-flex img { width: 80px; }
         }
-    </style>
+    .wk-people{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0 22px;max-width:640px}
+.wk-person{text-align:center;font-size:14px;line-height:1.35}
+.wk-person img{display:block;width:100%;max-width:150px;height:140px;object-fit:contain;margin:0 auto 6px}
+.wk-person strong{display:block;font-size:15px}
+.wk-person span{color:#666}
+@media(max-width:600px){.wk-person img{height:100px}.wk-person{font-size:12px}}
+</style>
 </head>
 <body>
 
@@ -523,6 +529,11 @@
             <p>
                 <strong>Jetzt gesucht: eure Beispiele.</strong> Schreibt uns, welches Problem ihr mitbringen würdet.
             </p>
+            <div class="wk-people">
+                <div class="wk-person"><img src="/werkstatt/haimerl.png" alt="Zeichnung von Martin Haimerl" loading="lazy"><strong>Prof. Dr. Martin Haimerl</strong><span>IFC Tuttlingen, HFU</span></div>
+                <div class="wk-person"><img src="/werkstatt/merz.png" alt="Zeichnung von Rudolf Merz" loading="lazy"><strong>Rudolf Merz</strong><span>IFC Tuttlingen, HFU</span></div>
+                <div class="wk-person"><img src="/werkstatt/finnern.png" alt="Zeichnung von Mark Finnern" loading="lazy"><strong>Mark Finnern</strong><span>KI-Impact Group, Schramberg</span></div>
+            </div>
             <div class="btn-row">
                 <a href="mailto:mark@finnern.com?subject=KI-Werkstatt%3A%20mein%20Thema&amp;body=Name%3A%0AUnternehmen%3A%0ATelefon%3A%0A%0AMein%20Problem%20f%C3%BCr%20die%20KI-Werkstatt%3A%0A" class="btn btn-gold">Thema einreichen →</a>
                 <a href="/werkstatt/" class="btn btn-outline">Mehr zur Werkstatt →</a>
